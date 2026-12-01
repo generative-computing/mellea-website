@@ -91,7 +91,7 @@ uv add "mellea[hf,llmon]>=0.9.0"
 
 Readers who already have a project can skip `uv init`.
 
-The preview models come in both [3b](https://huggingface.co/ibm-granite/granite-4.1-3b-llmon-preview) and [8b](https://huggingface.co/ibm-granite/granite-4.1-8b-llmon-preview) flavors. You don't download them separately: `LocalHFBackend` fetches the model from Hugging Face the first time you use it.
+The preview models come in both [3b](https://huggingface.co/ibm-granite/granite-4.1-3b-llmon-preview) and [8b](https://huggingface.co/ibm-granite/granite-4.1-8b-llmon-preview) flavors. Mellea fetches the model from Hugging Face automatically the first time you use it.
 You don't need to write any LLMON yourself. The `LocalHFBackend` will automatically use the `LLMONFormatter` when using either of the two Granite LLMON preview models, and the formatter fills the
 fields of each chat message so the model's chat template produces the markup. The
 model IDs are also available as `IBM_GRANITE_4_1_3B_LLMON_PREVIEW` and
